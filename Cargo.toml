@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
   "examples/*",
+  "examples/boards/esp32h2-supermini-demo",
   "src/ariel-os",
   "src/ariel-os-alloc",
   "src/ariel-os-bench",

@@ -1,0 +1,15 @@
+[package]
+name = "esp32h2-supermini-demo"
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ariel-os = { path = "../../../src/ariel-os", features = ["time", "ble-central"] }
+ariel-os-boards = { path = "../../../src/ariel-os-boards" }
+
+esp-hal = { workspace = true, features = ["esp32h2"] }
+trouble-host = { workspace = true, features = ["derive", "scan"] }
+esp-alloc = { workspace = true }
+embassy-futures = { workspace = true }
+heapless = "0.8"

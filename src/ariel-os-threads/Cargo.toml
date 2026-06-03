@@ -34,6 +34,9 @@ esp-hal = { workspace = true, features = ["esp32c3"] }
 [target.'cfg(context = "esp32c6")'.dependencies]
 esp-hal = { workspace = true, features = ["esp32c6"] }
 
+[target.'cfg(context = "esp32h2")'.dependencies]
+esp-hal = { workspace = true, features = ["esp32h2"] }
+
 [target.'cfg(context = "esp32s2")'.dependencies]
 esp-hal = { workspace = true, features = ["esp32s2"] }
 static_cell = { workspace = true, optional = true }

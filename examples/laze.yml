@@ -12,6 +12,7 @@ subdirs:
   - coap-client
   - coap-server
   - device-metadata
+  - boards/esp32h2-supermini-demo
   - gpio
   - gpio-reuse
   - hello-world

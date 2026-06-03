@@ -1,0 +1,6 @@
+[package]
+name = "ariel-os-boards-examples"
+version = "0.1.0"
+publish = false
+edition = "2024"
+

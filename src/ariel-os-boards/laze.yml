@@ -41,6 +41,12 @@ builders:
   provides:
   - has_buttons
   - has_leds
+- name: esp32-h2-supermini
+  parent: esp32h2
+  provides:
+  - has_buttons
+  - has_leds
+  - has_usb_cdc_acm_port
 - name: espressif-esp32-c3-devkit-rust-1
   parent: esp32-c3-mini-1
   provides:

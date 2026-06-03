@@ -17,6 +17,9 @@ pub fn init(peripherals: &mut crate::OptionalPeripherals) {
         context = "esp32c6" => {
             let _ = peripherals.I2C0.take().unwrap();
         }
+        context = "esp32h2" => {
+            let _ = peripherals.I2C0.take().unwrap();
+        }
         context = "esp32s2" => {
             let _ = peripherals.I2C0.take().unwrap();
             let _ = peripherals.I2C1.take().unwrap();

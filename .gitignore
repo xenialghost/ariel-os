@@ -1,3 +1,11 @@
 target/
 build/
 .gdb_history
+
+# IDE / OS junk
+.DS_Store
+.idea/
+task.md
+code_review_report.md
+implementation_plan.md
+walkthrough.md

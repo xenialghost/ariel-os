@@ -1,0 +1,26 @@
+version: 0.3.0
+targets:
+  esp32-h2-supermini:
+    chip: esp32h2
+    flags:
+      - has_usb_cdc_acm_port
+    buttons:
+      button0:
+        pin: GPIO9
+        active: low
+        aliases:
+          - BOOT
+    leds:
+      blue_led0:
+        pin: GPIO13
+        active: high
+        aliases:
+          - STATUS_LED
+      # WS2812 RGB LED on GPIO8, to be driven via RMT peripheral.
+      # Use esp-hal's RMT driver or the `esp-hal-smartled` crate.
+      # Pin alias exposed below for convenience.
+      rgb_led0:
+        pin: GPIO8
+        aliases:
+          - WS2812
+          - NEOPIXEL

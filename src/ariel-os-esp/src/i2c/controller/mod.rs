@@ -114,7 +114,7 @@ macro_rules! define_i2c_drivers {
                         .with_frequency(config.frequency.into())
                         // disable timeout as we handle that at a higher level.
                         .with_timeout(
-                            #[cfg(any(context = "esp32c3", context = "esp32c6", context = "esp32s2", context = "esp32s3"))]
+                            #[cfg(any(context = "esp32c3", context = "esp32c6", context = "esp32h2", context = "esp32s2", context = "esp32s3"))]
                             BusTimeout::Disabled,
                             // Use the maximum value as timeout cannot be disabled.
                             #[cfg(context = "esp32")]
@@ -188,6 +188,8 @@ define_i2c_drivers!(I2C0, I2C1);
 #[cfg(context = "esp32c3")]
 define_i2c_drivers!(I2C0);
 #[cfg(context = "esp32c6")]
+define_i2c_drivers!(I2C0);
+#[cfg(context = "esp32h2")]
 define_i2c_drivers!(I2C0);
 #[cfg(context = "esp32s2")]
 define_i2c_drivers!(I2C0, I2C1);
